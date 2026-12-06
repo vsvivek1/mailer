@@ -1,0 +1,11 @@
+{
+  "name": "cmkids-school-mailer",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Sends the school mail campaigns set up on quiz.calecutech.com (Admin → Mac mailer) and reports every result back",
+  "scripts": {
+    "start": "node mailer.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "nodemailer": "^6.9.14" }
+}

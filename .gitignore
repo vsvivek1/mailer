@@ -1,0 +1,6 @@
+.env
+node_modules/
+cache/
+*.log
+sent-log*.json
+.DS_Store
