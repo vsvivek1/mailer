@@ -23,7 +23,7 @@ Each account stops at its daily limit (set on the site) and carries on by itself
 
 ## Bcc campaigns (95 schools per mail)
 
-Tick **Send as Bcc, 95 schools per mail** on a campaign and press Start once. The Mac then sends one mail To info@calecutech.com with 95 schools in Bcc, again and again until the list is done. Google takes at most 100 recipients in one mail sent this way, and each school counts towards the account's daily limit (about 20 mails a day; set the account's limit to about 1,900, since the To address is not counted). Schools are kept with others that have the same classes, so each mail gets the right letter and files. The letter is general ("Dear Sir/Madam", "your school"), and schools unsubscribe by replying STOP.
+Tick **Send as Bcc, 95 schools per mail** on a campaign and press Start once. The Mac then sends one mail To info@calecutech.com with 95 schools in Bcc, again and again until the list is done. Google takes at most 100 recipients in one mail sent this way, and each school counts towards the account's daily limit (about 20 mails a day; set the account's limit to about 1,900, since the To address is not counted). Schools are kept with others that have the same classes, so each mail gets the right letter and files. The letter is general ("Dear Sir/Madam", "your school"), and the unsubscribe link asks the school for its email.
 
 This needs the updated mailer: `git pull`, then `pm2 restart school-mailer`. An older one is given no Bcc mails, and the site says so.
 
